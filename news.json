@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T04:09:58.759Z",
+  "fetchedAt": "2026-12-02T05:38:44.005Z",
   "sources": [
     {
       "id": "thaiger",
@@ -321,6 +321,6 @@
     }
   ],
   "freshness": {
-    "hoursSinceLastDraw": 28
+    "hoursSinceLastDraw": 30
   }
 }
